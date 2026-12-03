@@ -6,7 +6,7 @@ create table movies(
     movie_id int primary key,
     title varchar(255),
     original_language varchar(10),
-    release_data date,
+    release_date date,
     runtime int,
     budget bigint,
     revenue bigint,
@@ -35,7 +35,7 @@ create table cast(
     person_id int,
     actor_name varchar(255),
     character_name varchar(255),
-    cast_order int
+    cast_order int,
     foreign key (movie_id) references movies(movie_id)
 );
 
@@ -52,5 +52,6 @@ create table crew(
 create table movie_keywords(
     movie_id int,
     keyword_id int,
-    keyword_name varchar(100),
+    keyword_name varchar(100)
+    foreign key (movie_id) references movies(movie_id)
 );
