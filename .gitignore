@@ -1,3 +1,12 @@
+# virtual python enviornment
+
 .venv
 /venv
 venv
+
+# module packages 
+__pycache__
+
+# enviornment file
+
+.env
