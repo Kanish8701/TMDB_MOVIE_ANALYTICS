@@ -29,7 +29,7 @@ create table movie_genres(
     foreign key (genre_id) references genres(genre_id)
 );
 
-create table cast(
+create table `cast`(
     cast_row_id int primary key auto_increment,
     movie_id int,
     person_id int,
@@ -52,6 +52,6 @@ create table crew(
 create table movie_keywords(
     movie_id int,
     keyword_id int,
-    keyword_name varchar(100)
+    keyword_name varchar(100),
     foreign key (movie_id) references movies(movie_id)
 );
